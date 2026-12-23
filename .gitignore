@@ -1,3 +1,5 @@
+# Closed-source release repository — ignore everything except public repo page files
 *
-!README.md
+!.gitignore
 !Logo.png
+!README.md
