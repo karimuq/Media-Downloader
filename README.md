@@ -1,18 +1,12 @@
 <div align="center">
-  <img src="Logo.png" alt="Media Downloader" width="112" />
+  <img src="Logo.png" alt="Media Downloader" width="128" />
   <h1>Media Downloader</h1>
-  <p><strong>Fast, clean video, audio, and playlist downloads for Windows &amp; Android.</strong></p>
+  <p><strong>A fast, modern video, audio &amp; playlist downloader for Windows and Android.</strong></p>
 
   <p>
-    <a href="https://github.com/karimuq/Media-Downloader/releases/latest">
-      <img src="https://img.shields.io/github/v/release/karimuq/Media-Downloader?style=for-the-badge&color=6366f1&label=Latest%20Release" alt="Latest Release" />
-    </a>
-    <img src="https://img.shields.io/badge/Windows-x64-0ea5e9?style=for-the-badge&logo=windows&logoColor=white" alt="Windows x64" />
-    <img src="https://img.shields.io/badge/Android-8.0%2B-22c55e?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
-  </p>
-
-  <p>
-    <a href="https://github.com/karimuq/Media-Downloader/releases/latest"><strong>⬇️ Download Latest Release</strong></a>
+    <img src="https://img.shields.io/badge/PLATFORM-WINDOWS%20%7C%20ANDROID-22c55e?style=for-the-badge" alt="Platform: Windows | Android" />
+    <img src="https://img.shields.io/badge/VERSION-1.2.0-111827?style=for-the-badge" alt="Version: 1.2.0" />
+    <img src="https://img.shields.io/badge/LICENSE-PROPRIETARY-ef4444?style=for-the-badge" alt="License: Proprietary" />
   </p>
 </div>
 
@@ -20,13 +14,10 @@
 
 ## Downloads
 
-Grab the latest installers from the **[Releases](https://github.com/karimuq/Media-Downloader/releases/latest)** page:
-
-| Platform | File | Notes |
-| --- | --- | --- |
-| **Windows (x64)** | `Media Downloader Setup.exe` | Custom dark installer — self-contained (no extra dependencies needed) |
-| **Android (ARM64)** | `Media-Downloader-arm64.apk` | Recommended for most modern Android phones (~57 MB) |
-| **Android (Universal)** | `Media-Downloader-universal.apk` | Works on all Android architectures |
+| Platform | File | Size | Download |
+| --- | --- | --- | --- |
+| **Windows (x64)** | `Media-Downloader-Setup-1.2.0.exe` | 238.2 MB | [Download for Windows](https://github.com/karimuq/Media-Downloader/raw/main/Media-Downloader-Setup-1.2.0.exe) |
+| **Android** | `Media-Downloader-1.2.0.apk` | 56.8 MB | [Download for Android](https://github.com/karimuq/Media-Downloader/raw/main/Media-Downloader-1.2.0.apk) |
 
 ---
 
@@ -40,17 +31,11 @@ Grab the latest installers from the **[Releases](https://github.com/karimuq/Medi
 
 ---
 
-## Quick Start
+## How to Use
 
-### Windows
-1. Download **`Media Downloader Setup.exe`** from [Releases](https://github.com/karimuq/Media-Downloader/releases/latest).
-2. Run the setup installer and launch **Media Downloader**.
-3. Paste any video, audio, or playlist link and click **Download** (or the gear icon to pick a specific resolution/format).
-
-### Android
-1. Download **`Media-Downloader-arm64.apk`** from [Releases](https://github.com/karimuq/Media-Downloader/releases/latest).
-2. Install the APK on your phone (enable *Install unknown apps* if prompted).
-3. Paste a link and tap **Download** — files save directly to `Downloads/Media Downloader` (or any custom folder you pick in Settings).
+1. **Download:** Click **Download for Windows** or **Download for Android** in the table above.
+2. **Install:** Run `Media-Downloader-Setup-1.2.0.exe` on Windows, or install `Media-Downloader-1.2.0.apk` on Android.
+3. **Download Media:** Paste any video, audio, or playlist link and click **Download** (or tap the gear icon to pick a specific resolution or format).
 
 ---
 

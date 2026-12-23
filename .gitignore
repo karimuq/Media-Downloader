@@ -1,5 +1,8 @@
-# Closed-source release repository — ignore everything except public repo page files
+# Closed-source release repository — ignore everything except public repo files
 *
 !.gitignore
+!.gitattributes
 !Logo.png
 !README.md
+!Media-Downloader-Setup-1.2.0.exe
+!Media-Downloader-1.2.0.apk
