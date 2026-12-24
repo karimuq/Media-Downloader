@@ -21,6 +21,17 @@
 
 ---
 
+
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshot.png" alt="Media Downloader UI" width="720" />
+</p>
+
+---
+
 ## Features
 
 - **1,000+ Supported Sites** — YouTube, Instagram, TikTok, X (Twitter), Vimeo, SoundCloud, Twitch, Reddit, Facebook, and more.
