@@ -21,9 +21,6 @@
 
 ---
 
-
----
-
 ## Screenshots
 
 <p align="center">
